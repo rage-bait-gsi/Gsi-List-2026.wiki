@@ -7,5 +7,5 @@
 | **Voltage OS 5.2/5.1/5.0** | Doze-off | 16.0 QPR0 | [Github](https://github.com/Doze-off/voltage_a16_treble/releases)
 | **Infinity X 3.5** | Doze-off | 16.0 QPR0 | [Github](https://github.com/Doze-off/ProjectInfinity-X_gsi/releases/tag/2026-01-10)
 | **Derpfrest 16.0** | Doze-off | 16.0 QPR0 | [Github](https://github.com/Doze-off/Derpfest_treble/releases/tag/2025-12-22)
-| **Google GSI** | Google | 15.0 | [Android Devlopers](https://developer.android.com/about/versions/15/gsi-release-notes&ved=2ahUKEwjF-cjBvJKSAxVMumMGHa-aLvYQy_kOegYIAQgKEAI&opi=89978449&cd&psig=AOvVaw1mhnCzpFuqtXrSsc8KgLp4&ust=1768735816447000)
+| **Google GSI** | Google | 15.0 | [Android Devlopers](https://www.google.com/url?sa=i&source=web&rct=j&url=https://developer.android.com/about/versions/15/gsi-release-notes&ved=2ahUKEwjF-cjBvJKSAxVMumMGHa-aLvYQy_kOegYIAQgKEAI&opi=89978449&cd&psig=AOvVaw1mhnCzpFuqtXrSsc8KgLp4&ust=1768735816447000)
 
